@@ -1,5 +1,15 @@
-data/raw/
-data/processed/
+# Data (never commit) - keep folder structure only
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Models / artifacts
+*.joblib
+*.pkl
+
+# Environment / editor
 .venv/
 .ipynb_checkpoints/
 __pycache__/
+.DS_Store

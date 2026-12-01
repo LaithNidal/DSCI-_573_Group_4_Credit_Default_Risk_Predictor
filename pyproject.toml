@@ -1,15 +1,19 @@
 [project]
 name = "dsci-573-group-4-credit-default-risk-predictor"
 version = "0.1.0"
-description = "Add your description here"
+description = "Predicting Home Credit loan default (DSCI 573 Group 4)"
 readme = "README.md"
 authors = [
     { name = "Laith Saeed", email = "laithsaeed73@gmail.com" }
 ]
 requires-python = ">=3.14"
 dependencies = [
+    "joblib>=1.6.0",
     "jupyter>=1.1.1",
-    "lab>=8.11",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.9.1",
+    "seaborn>=0.13.2",
 ]
 
 [project.scripts]
