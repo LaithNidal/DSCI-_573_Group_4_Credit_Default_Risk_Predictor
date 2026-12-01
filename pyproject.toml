@@ -1,0 +1,20 @@
+[project]
+name = "dsci-573-group-4-credit-default-risk-predictor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Laith Saeed", email = "laithsaeed73@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "jupyter>=1.1.1",
+    "lab>=8.11",
+]
+
+[project.scripts]
+dsci-573-group-4-credit-default-risk-predictor = "dsci_573_group_4_credit_default_risk_predictor:main"
+
+[build-system]
+requires = ["uv_build>=0.12.7,<0.13.0"]
+build-backend = "uv_build"
